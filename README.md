@@ -358,7 +358,7 @@ I'm always open to connecting with developers, technology enthusiasts, and profe
 
 <p align="left">
   <a href="https://farel-bayone.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt=" Farel Portfolio" />
+    <img src="https://img.shields.io/badge/Farel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt=" Farel Portfolio" />
   </a>
   <a href="https://marshanda-azzahra.vercel.app/">
     <img src="https://img.shields.io/badge/Marshanda-800020?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xIDNoMjJMMTIgMjJ6Ii8%2BPC9zdmc%2BCg%3D%3D" alt="Marshanda Portfolio" />

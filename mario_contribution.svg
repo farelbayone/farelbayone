@@ -251,14 +251,14 @@
   <use href="#bush" x="1110" y="130" />
   <rect x="10" y="108" width="24" height="30" fill="#00A800" stroke="#000"/>
   <rect x="8" y="108" width="28" height="10" fill="#00A800" stroke="#000"/>
-  <rect x="726" y="124" width="10" height="10" class="lvl3" />
+  <rect x="726" y="124" width="10" height="10" class="lvl4" />
   <rect x="740" y="40" width="10" height="10" class="lvl4" />
-  <rect x="740" y="54" width="10" height="10" class="lvl3" />
-  <rect x="740" y="82" width="10" height="10" class="lvl2" />
+  <rect x="740" y="54" width="10" height="10" class="lvl4" />
+  <rect x="740" y="82" width="10" height="10" class="lvl4" />
   <rect x="754" y="96" width="10" height="10" class="lvl4" />
   <rect x="754" y="110" width="10" height="10" class="lvl4" />
-  <rect x="754" y="124" width="10" height="10" class="lvl2" />
-  <rect x="768" y="96" width="10" height="10" class="lvl2" />
+  <rect x="754" y="124" width="10" height="10" class="lvl3" />
+  <rect x="768" y="96" width="10" height="10" class="lvl3" />
   <rect x="768" y="110" width="10" height="10" class="lvl4" />
   <g>
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-5; 0,0; 0,0" keyTimes="0;0.0421;0.0501;0.0581;1" dur="20s" repeatCount="indefinite" />
@@ -292,7 +292,28 @@
     <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-5; 0,0; 0,0" keyTimes="0;0.8331;0.8411;0.8491;1" dur="20s" repeatCount="indefinite" />
     <rect x="745.0" y="0.0" width="18" height="18" fill="#C84C0C" stroke="#6B2608" stroke-width="1.5" /><path d="M 745.0 9.0 H 763.0 M 754.0 0.0 V 9.0 M 749.5 9.0 V 18.0 M 758.5 9.0 V 18.0" stroke="#6B2608" stroke-width="1" fill="none" />
   </g>
+  <g transform="translate(726, 112)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.7538;0.7738;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.7538;0.7738;1" dur="20s" repeatCount="indefinite" />
+      <use href="#coin" x="0" y="0" />
+    </g>
+  </g>
   <g transform="translate(740, 28)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.8207;0.8407;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8207;0.8407;1" dur="20s" repeatCount="indefinite" />
+      <use href="#coin" x="0" y="0" />
+    </g>
+  </g>
+  <g transform="translate(740, 42)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.8207;0.8407;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8207;0.8407;1" dur="20s" repeatCount="indefinite" />
+      <use href="#coin" x="0" y="0" />
+    </g>
+  </g>
+  <g transform="translate(740, 70)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.8207;0.8407;1" dur="20s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8207;0.8407;1" dur="20s" repeatCount="indefinite" />
